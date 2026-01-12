@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Events UI</title>
+    <style>
+      body {
+        background: #000;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 30px;
+      }
+
+      /* Tabs */
+      .tabs {
+        display: flex;
+        gap: 30px;
+        border-bottom: 1px solid #444;
+        margin-bottom: 30px;
+      }
+
+      .tab {
+        cursor: pointer;
+        padding-bottom: 10px;
+        font-size: 14px;
+        text-transform: uppercase;
+        color: #aaa;
+      }
+
+      .tab.active {
+        color: #fff;
+        border-bottom: 2px solid #00aaff;
+      }
+
+      /* Grid */
+      .events-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      /* Card */
+      .event-card {
+        background: #fff;
+        color: #000;
+        border-radius: 12px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .event-card img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+      }
+
+      .event-content {
+        padding: 15px;
+        flex: 1;
+      }
+
+      .event-title {
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .event-date {
+        font-size: 12px;
+        color: #666;
+        margin-bottom: 10px;
+      }
+
+      .event-organizer {
+        font-size: 12px;
+        margin-bottom: 15px;
+      }
+
+      .event-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .learn-more {
+        background: #ff3b3b;
+        color: #fff;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 12px;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Tabs -->
+    <div class="tabs">
+      <div class="tab active" data-filter="all">All Posts</div>
+      <div class="tab" data-filter="upcoming">Upcoming</div>
+      <div class="tab" data-filter="past">Past</div>
+      <div class="tab" data-filter="seminar">Seminar</div>
+    </div>
+
+    <!-- Events -->
+    <div class="events-grid" id="eventsGrid"></div>
+
+    <script>
+      const eventsData = [
+        {
+          id: 1,
+          title: "Navident Clarona in India imparting education",
+          date: "2021-06-21",
+          type: "seminar",
+          status: "past",
+          image: "https://via.placeholder.com/300x180",
+          organizer: "Set Your Vendor",
+        },
+        {
+          id: 2,
+          title: "Navident Installation at Thanjavur",
+          date: "2021-05-06",
+          type: "installation",
+          status: "past",
+          image: "https://via.placeholder.com/300x180",
+          organizer: "Set Your Vendor",
+        },
+        {
+          id: 3,
+          title: "Indian Medical Association Meeting – Navident Solutions",
+          date: "2021-03-28",
+          type: "seminar",
+          status: "past",
+          image: "https://via.placeholder.com/300x180",
+          organizer: "Set Your Vendor",
+        },
+        {
+          id: 4,
+          title: "Navident Training at Pune",
+          date: "2026-02-15",
+          type: "training",
+          status: "upcoming",
+          image: "https://via.placeholder.com/300x180",
+          organizer: "Set Your Vendor",
+        },
+        {
+          id: 5,
+          title: "New Delhi at Indian Habitat Center",
+          date: "2026-03-30",
+          type: "seminar",
+          status: "upcoming",
+          image: "https://via.placeholder.com/300x180",
+          organizer: "Set Your Vendor",
+        },
+        {
+          id: 6,
+          title: "B&B Dental Education Series – 2026",
+          date: "2026-06-28",
+          type: "seminar",
+          status: "upcoming",
+          image: "https://via.placeholder.com/300x180",
+          organizer: "Set Your Vendor",
+        },
+      ];
+
+      const grid = document.getElementById("eventsGrid");
+      const tabs = document.querySelectorAll(".tab");
+
+      function renderEvents(filter) {
+        grid.innerHTML = "";
+
+        let filteredEvents = eventsData;
+
+        if (filter === "past") {
+          filteredEvents = eventsData.filter((e) => e.status === "past");
+        } else if (filter === "upcoming") {
+          filteredEvents = eventsData.filter((e) => e.status === "upcoming");
+        } else if (filter === "seminar") {
+          filteredEvents = eventsData.filter((e) => e.type === "seminar");
+        }
+
+        filteredEvents.forEach((event) => {
+          grid.innerHTML += `
+        <div class="event-card">
+          <img src="${event.image}" alt="${event.title}">
+          <div class="event-content">
+            <div class="event-title">${event.title}</div>
+            <div class="event-date">${new Date(event.date).toDateString()}</div>
+            <div class="event-organizer">Organized by ${event.organizer}</div>
+            <div class="event-footer">
+              <span></span>
+              <a href="#" class="learn-more">Learn More</a>
+            </div>
+          </div>
+        </div>
+      `;
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          renderEvents(tab.dataset.filter);
+        });
+      });
+
+      // Initial load
+      renderEvents("all");
+    </script>
+  </body>
+</html>

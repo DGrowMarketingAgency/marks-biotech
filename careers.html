@@ -44,12 +44,12 @@
                 <div class="mega-column column-3" id="col3">
                   <h4>Implants</h4>
                   <ul>
-                    <li data-img="duravit-ev"><a href="https://b-and-b-india.netlify.app/uniqueimplant#design1">DURAVIT EV</a></li>
-                    <li data-img="duravit-3p"><a href="https://b-and-b-india.netlify.app/uniqueimplant#design2">DURAVIT 3P</a></li>
-                    <li data-img="duravit-wide"><a href="https://b-and-b-india.netlify.app/uniqueimplant#design3">DURAVIT Wide</a></li>
-                    <li data-img="duravit-pterygo"><a href="https://b-and-b-india.netlify.app/uniqueimplant#design4">DURAVIT Pterygo</a></li>
-                    <li data-img="duravit-slim"><a href="https://b-and-b-india.netlify.app/uniqueimplant#design5">DURAVIT Slim</a></li>
-                    <li data-img="duravit-slim"><a href="https://b-and-b-india.netlify.app/uniqueimplant#design6">DURAVIT Mini</a></li>
+                    <li data-img="duravit-ev"><a href="https://b-and-b.netlify.app/">DURAVIT EV</a></li>
+                    <li data-img="duravit-3p"><a href="https://b-and-b.netlify.app/">DURAVIT 3P</a></li>
+                    <li data-img="duravit-wide"><a href="https://b-and-b.netlify.app/">DURAVIT Wide</a></li>
+                    <li data-img="duravit-pterygo"><a href="https://b-and-b.netlify.app/">DURAVIT Pterygo</a></li>
+                    <li data-img="duravit-slim"><a href="https://b-and-b.netlify.app/">DURAVIT Slim</a></li>
+                    <li data-img="duravit-slim"><a href="https://b-and-b.netlify.app/">DURAVIT Mini</a></li>
                   </ul>
                 </div>
 
@@ -125,7 +125,7 @@
     </p>
     <div class="hero-cta">
       <button class="btn-primary">View Open Positions</button>
-      <button class="btn-outline">Send Your Resume</button>
+      <button class="btn-outline"><a href="#form"> Send Your Resume</a></button>
     </div>
     <div class="hero-image">
       <img src="./assets/careers/lab-team.jpg" alt="">
@@ -147,82 +147,54 @@
   </div>
 </section>
 
-
-<!-- 3. CULTURE SECTION -->
-<section class="culture">
-  <div class="culture-container">
-    <h2>Our Work Culture</h2>
-    <p>
-      At Marks Biotech, we believe in quality, integrity and continuous learning.
-      We encourage innovation, teamwork and ownership while maintaining a professional workplace.
-    </p>
-
-    <ul class="culture-points">
-      <li>Transparent communication</li>
-      <li>Ethical practices</li>
-      <li>Equal opportunity employer</li>
-      <li>Performance-driven growth</li>
-    </ul>
-  </div>
-</section>
-
-
-<!-- 4. DEPARTMENTS -->
-<section class="departments">
-  <h2>Departments & Teams</h2>
-  <div class="dept-grid">
-
-    <div class="dept"><i class="fa-solid fa-flask"></i> Research & Development</div>
-    <div class="dept"><i class="fa-solid fa-tooth"></i> Product & Clinical Support</div>
-    <div class="dept"><i class="fa-solid fa-chart-line"></i> Sales & Marketing</div>
-    <div class="dept"><i class="fa-solid fa-gears"></i> Operations & Supply Chain</div>
-    <div class="dept"><i class="fa-solid fa-scale-balanced"></i> Regulatory & Compliance</div>
-    <div class="dept"><i class="fa-solid fa-display"></i> Digital / IT / Content</div>
-    <div class="dept"><i class="fa-solid fa-file-invoice-dollar"></i> Finance & Administration</div>
-
-  </div>
-</section>
-
-
-<!-- 5. CURRENT OPENINGS -->
-<section class="openings">
-  <h2>Current Openings</h2>
-
-  <div class="opening-card">
-    <h3><i class="fa-solid fa-user-nurse"></i> Clinical Support Executive</h3>
-    <div class="details">
-      <span><i class="fa-solid fa-location-dot"></i> Chennai</span>
-      <span><i class="fa-solid fa-briefcase"></i> 1–3 years</span>
-      <span><i class="fa-solid fa-tooth"></i> Clinical / Dental</span>
-    </div>
-    <button class="btn-primary small">Apply Now</button>
-  </div>
-
-  <div class="opening-card">
-    <h3><i class="fa-solid fa-chart-line"></i> Sales Executive – Dental Implants</h3>
-    <div class="details">
-      <span><i class="fa-solid fa-location-dot"></i> Multiple Locations</span>
-      <span><i class="fa-solid fa-briefcase"></i> 2+ years</span>
-    </div>
-    <button class="btn-primary small">Apply Now</button>
-  </div>
-
-</section>
-
-
-
-<!-- 6. APPLY FORM -->
-<section class="apply">
-  <h2>How to Apply</h2>
+<section class="apply" id="form">
+  <h2>Application Form</h2>
 
   <form class="apply-form">
-    <input type="text" placeholder="Full Name">
-    <input type="email" placeholder="Email Address">
-    <input type="text" placeholder="Phone Number">
-    <input type="text" placeholder="Role Applying For">
-    <input type="file" accept=".pdf,.doc,.docx">
-    <textarea placeholder="Message (optional)"></textarea>
+
+    <label style="text-align:left;">Full Name <span style="color:red">*</span></label>
+    <input type="text" placeholder="Enter Full Name" required>
+
+    <label style="text-align:left;">Email Address <span style="color:red">*</span></label>
+    <input type="email" placeholder="Enter Email Address" required>
+
+    <label style="text-align:left;">Mobile Number <span style="color:red">*</span></label>
+    <input type="tel" placeholder="Enter Mobile Number" required>
+
+    <label style="text-align:left;">Address <span style="color:red">*</span></label>
+    <textarea placeholder="Enter Address" rows="2" required></textarea>
+
+    <label style="text-align:left;">Role Applying For <span style="color:red">*</span></label>
+    <select required style="
+      width:100%;
+      padding:18px 14px;
+      border-radius:8px;
+      border:1px solid rgba(255,0,0,0.4);
+      background:rgba(255,255,255,0.08);
+      color:#fff;
+      font-size:16px;
+      outline:none;
+    ">
+      <option value="" disabled selected>Select Role</option>
+      <option value="role1">Role 1</option>
+      <option value="role2">Role 2</option>
+      <option value="role3">Role 3</option>
+    </select>
+
+    <label style="text-align:left;">Years of Experience <span style="color:red">*</span></label>
+    <input type="text" placeholder="Enter Years of Experience" required>
+
+    <label style="text-align:left;">Current / Previous Company <span style="color:red">*</span></label>
+    <input type="text" placeholder="Enter Company Name" required>
+
+    <label style="text-align:left;">Upload Resume <span style="color:red">*</span></label>
+    <input type="file" accept=".pdf,.doc,.docx" required>
+
+    <label style="text-align:left;">Message (optional)</label>
+    <textarea placeholder="Enter Message"></textarea>
+
     <button class="btn-primary">Submit Application</button>
+
   </form>
 
   <div class="apply-alt">
@@ -233,226 +205,104 @@
 
 
 
-<!-- 7. Growth & Learning -->
-<section class="growth">
-  <h2>Growth & Learning Opportunities</h2>
-
-  <ul class="growth-list">
-    <li><i class="fa-solid fa-tooth"></i> Product training & clinical exposure</li>
-    <li><i class="fa-solid fa-user-graduate"></i> Learn from industry experts</li>
-    <li><i class="fa-solid fa-briefcase"></i> On-the-job training</li>
-    <li><i class="fa-solid fa-arrow-trend-up"></i> Performance-based promotions</li>
-  </ul>
-</section>
 
 
-<section class="life">
-  <h2>Life at Marks Biotech</h2>
-  <div class="life-grid">
-    <img src="./assets/careers/img1.jpg" alt="">
-    <img src="./assets/careers/img2.jpg" alt="">
-    <img src="./assets/careers/img3.jpg" alt="">
-    <img src="./assets/careers/img4.jpg" alt="">
-  </div>
-</section>
 
 
-<!-- 9. EQUAL OPPORTUNITY -->
-<section class="eoe">
-  <p>
-    Marks Biotech is an equal opportunity employer. We value diversity and do not discriminate based on gender, religion, caste or background.
-  </p>
-</section>
 
 
-<!-- 10. CTA FOOTER -->
-<section class="career-cta-final">
-  <h2>Ready to grow with us?</h2>
-  <p>Send your resume today and be part of dental innovation.</p>
-  <button class="btn-primary">Apply Now</button>
-</section>
+
+
+
+
+
+
+    <footer class="about-footer">
+      <!-- TOP -->
+      <div class="about-footer-top">
+        <div class="about-footer-title">
+          <p>We are here to support You</p>
+          <h2>Connect with us</h2>
+        </div>
+
+        <div class="about-subscribe-box">
+          <input type="email" placeholder="Enter your mail id" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <hr />
+
+      <!-- BOTTOM -->
+      <div class="footer-content">
+        <!-- QUICK LINKS -->
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <ul>
+            <li>Highlights</li>
+            <li>About us</li>
+            <li>Navident</li>
+            <li>MicronMapper</li>
+            <li>B&B Dental</li>
+            <li>Blog</li>
+            <li>Event</li>
+          </ul>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li>Dental implants</li>
+            <li>Free hand Surgical</li>
+            <li>Computer Guided Surgery</li>
+            <li>Allograft</li>
+            <li>Xenograft</li>
+            <li>Robotic Navigation</li>
+            <li>Photogrammetry</li>
+            <li>Science</li>
+          </ul>
+        </div>
+
+        <!-- ADDRESS -->
+        <div class="footer-col address">
+          <h4>Address</h4>
+
+          <p class="he-red">Operation and Communication Address</p>
+          <p>
+            84, 1st floor, Thirupathy Nagar,<br />
+            Mainroad, 1st Cross street,<br />
+            Valasaravakkam, Chennai-600087.
+          </p>
+
+          <p class="he-red">Registered Office Address</p>
+          <p>
+            104/5, 6th street, s-1, 2nd floor, The Brown CLS Bulding, Ratha
+            Avenue, Valasaravakam, Chennai-600087.
+          </p>
+
+          <p class="contact">📞 +91 44 485 93250</p>
+          <p class="contact">📞+91 98198 93250 ,+91 98403 20250</p>
+          <p class="contact">✉ info@marksbiotech.com</p>
+        </div>
+
+        <!-- LOGO + MAP -->
+        <div class="footer-col logo-map">
+          <img
+            src="assets/imgs/marks-biotech-logo 1.png"
+            alt="Marks Biotech Logo"
+            class="logo"
+          />
+          <div class="map-box">Location</div>
+        </div>
+      </div>
+    </footer>
 
 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-<!-- <script >  // ===============================
-// GSAP + SCROLLTRIGGER SETUP
-// ===============================
-gsap.registerPlugin(ScrollTrigger);
 
-// Smooth global defaults
-gsap.defaults({
-  ease: "power2.out",
-  duration: 0.8
-});
-
-// ===============================
-// HERO LOAD-IN
-// ===============================
-gsap.from(".career-hero h1", {
-  opacity: 0,
-  y: 30,
-  duration: 1
-});
-
-gsap.from(".career-hero .hero-sub", {
-  opacity: 0,
-  y: 20,
-  delay: 0.1
-});
-
-gsap.from(".career-hero .hero-cta", {
-  opacity: 0,
-  y: 20,
-  delay: 0.2
-});
-
-gsap.from(".career-hero .hero-image img", {
-  opacity: 0,
-  y: 40,
-  delay: 0.4,
-  duration: 1.1
-});
-
-
-// ===============================
-// WHY WORK WITH US (stagger cards)
-// ===============================
-gsap.from(".why-card", {
-  scrollTrigger: {
-    trigger: ".why-work",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 35,
-  stagger: 0.12
-});
-
-
-// ===============================
-// CULTURE SECTION
-// ===============================
-gsap.from(".culture-container h2", {
-  scrollTrigger: {
-    trigger: ".culture",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 25
-});
-
-gsap.from(".culture-container p", {
-  scrollTrigger: {
-    trigger: ".culture",
-    start: "top 80%"
-  },
-  opacity: 0,
-  y: 20,
-  delay: 0.1
-});
-
-gsap.from(".culture-points li", {
-  scrollTrigger: {
-    trigger: ".culture-points",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 20,
-  stagger: 0.10,
-  delay: 0.15
-});
-
-
-// ===============================
-// DEPARTMENTS (grid stagger)
-// ===============================
-gsap.from(".dept", {
-  scrollTrigger: {
-    trigger: ".departments",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 30,
-  stagger: 0.12
-});
-
-
-// ===============================
-// OPENINGS (cards lift)
-// ===============================
-gsap.from(".opening-card", {
-  scrollTrigger: {
-    trigger: ".openings",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 25,
-  stagger: 0.15
-});
-
-
-// ===============================
-// APPLY FORM
-// ===============================
-gsap.from(".apply h2", {
-  scrollTrigger: {
-    trigger: ".apply",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 25
-});
-
-gsap.from(".apply-form input, .apply-form textarea, .apply-form button", {
-  scrollTrigger: {
-    trigger: ".apply-form",
-    start: "top 80%"
-  },
-  opacity: 0,
-  y: 18,
-  stagger: 0.08
-});
-
-
-// ===============================
-// GROWTH + LIFE SECTION
-// ===============================
-gsap.from(".growth li", {
-  scrollTrigger: {
-    trigger: ".growth",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 20,
-  stagger: 0.1
-});
-
-gsap.from(".life-grid img", {
-  scrollTrigger: {
-    trigger: ".life",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 20,
-  stagger: 0.08
-});
-
-
-// ===============================
-// FINAL CTA
-// ===============================
-gsap.from(".career-cta-final h2, .career-cta-final p, .career-cta-final button", {
-  scrollTrigger: {
-    trigger: ".career-cta-final",
-    start: "top 85%"
-  },
-  opacity: 0,
-  y: 20,
-  stagger: 0.1
-});
-
-</script> -->
 </body>
 </html>
