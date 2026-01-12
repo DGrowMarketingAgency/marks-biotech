@@ -3,99 +3,123 @@
   <head>
     <meta charset="UTF-8" />
     <title>Events UI</title>
-    <style>
-      body {
-        background: #000;
-        color: #fff;
-        font-family: Arial, sans-serif;
-        margin: 0;
-        padding: 30px;
-      }
+    <link rel="stylesheet" href="./events.css"/>
+    <link rel="stylesheet" href="./nav.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-      /* Tabs */
-      .tabs {
-        display: flex;
-        gap: 30px;
-        border-bottom: 1px solid #444;
-        margin-bottom: 30px;
-      }
-
-      .tab {
-        cursor: pointer;
-        padding-bottom: 10px;
-        font-size: 14px;
-        text-transform: uppercase;
-        color: #aaa;
-      }
-
-      .tab.active {
-        color: #fff;
-        border-bottom: 2px solid #00aaff;
-      }
-
-      /* Grid */
-      .events-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-        gap: 25px;
-      }
-
-      /* Card */
-      .event-card {
-        background: #fff;
-        color: #000;
-        border-radius: 12px;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
-      }
-
-      .event-card img {
-        width: 100%;
-        height: 170px;
-        object-fit: cover;
-      }
-
-      .event-content {
-        padding: 15px;
-        flex: 1;
-      }
-
-      .event-title {
-        font-size: 14px;
-        font-weight: bold;
-        margin-bottom: 10px;
-      }
-
-      .event-date {
-        font-size: 12px;
-        color: #666;
-        margin-bottom: 10px;
-      }
-
-      .event-organizer {
-        font-size: 12px;
-        margin-bottom: 15px;
-      }
-
-      .event-footer {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-      }
-
-      .learn-more {
-        background: #ff3b3b;
-        color: #fff;
-        padding: 6px 14px;
-        border-radius: 20px;
-        font-size: 12px;
-        text-decoration: none;
-      }
-    </style>
+   
   </head>
   <body>
+
+    <header class="site-header">
+      <div class="nav-container">
+        <div class="nav-top">
+          <div class="hamburger" id="hamburger">☰</div>
+          <div class="logo">
+            <img src="./assets/imgs/marks-biotech-logo 1.png" alt="" />
+          </div>
+        </div>
+        <div class="nav-bottom">
+          <ul class="nav-main-menu">
+            <li><a href="./index.html">Highlights</a></li>
+
+            <!-- ================= Dental Implantology ================= -->
+            <li class="has-mega">
+              Dental Implantology
+
+              <div class="mega-menu">
+                
+
+                <!-- COLUMN 2 -->
+                <div class="mega-column column-2" id="col2">
+                  <ul>
+                    <li data-img="heritage"><a href="./heritage.html">Heritage </a></li>
+                    <li id="unique" data-img="unique"><a href="#col3">Unique Design</a></li>
+                    <li data-img="custom"><a href="https://b-and-b-india.netlify.app/subperiosteal">Customized Implants</a></li>
+                    <li data-img="guided"><a href="https://b-and-b-india.netlify.app/digitalsurgicalguide">Digital Guided Surgery</a></li>
+                    <li data-img="kits"><a href="https://b-and-b-india.netlify.app/surgicalkit">Surgical Kits</a></li>
+                  </ul>
+                </div>
+
+                <!-- COLUMN 3 -->
+                <div class="mega-column column-3" id="col3">
+                  <h4>Implants</h4>
+                  <ul>
+                    <li data-img="duravit-ev"><a href="https://b-and-b.netlify.app/">DURAVIT EV</a></li>
+                    <li data-img="duravit-3p"><a href="https://b-and-b.netlify.app/">DURAVIT 3P</a></li>
+                    <li data-img="duravit-wide"><a href="https://b-and-b.netlify.app/">DURAVIT Wide</a></li>
+                    <li data-img="duravit-pterygo"><a href="https://b-and-b.netlify.app/">DURAVIT Pterygo</a></li>
+                    <li data-img="duravit-slim"><a href="https://b-and-b.netlify.app/">DURAVIT Slim</a></li>
+                    <li data-img="duravit-slim"><a href="https://b-and-b.netlify.app/">DURAVIT Mini</a></li>
+                  </ul>
+                </div>
+
+                <!-- IMAGES -->
+                <div class="mega-images">
+                  <img id="img1" src="./assets/imgs/di-1.webp" />
+                  <img id="img2" src="./assets/imgs/di-2.jpg" />
+                </div>
+              </div>
+            </li>
+
+            <li><a href="https://b-and-b-india.netlify.app/conexaconnection">Prosthetics</a></li>
+
+            <!-- ================= Regenerative ================= -->
+            <li class="has-mega">
+              Regenerative Products
+              <div class="mega-menu">
+                <div class="mega-column">
+                  <h4>Bonegraft</h4>
+                  <ul>
+                    <li><a href="./allograft.html">Allograft</a></li>
+                    <li><a href="./xenograft.html">Xenograft</a></li>
+                  </ul>
+                </div>
+                <div class="mega-images">
+                  <img src="./assets/imgs/g-1.jpg" />
+                  <img src="./assets/imgs/g-2.jpg" />
+                </div>
+              </div>
+            </li>
+
+            <!-- ================= Robotic ================= -->
+            <li class="has-mega">
+              Robotic Navigation
+              <div class="mega-menu">
+                <div class="mega-column">
+                  <h4>Navident</h4>
+                  <ul>
+                    <li><a href="https://marksbiotech.com/navident-3.0">Navident 3.0</a></li>
+                    <li><a href="https://marksbiotech.com/navident-4.0/">Navident 4.0 EVO</a></li>
+                  </ul>
+                </div>
+                <div class="mega-images">
+                  <img src="./assets/imgs/r-1.jpg" />
+                  <img src="./assets/imgs/r-2.jpg" />
+                </div>
+              </div>
+            </li>
+
+            <li><a href="https://marksbiotech.com/micronmapper/">Photogrammetry</a></li>
+            <li><a href="#">Education</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="./careers.html">Careers</li>
+            <li><a href="./about.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- ============================
+     CAREERS PAGE
+     ============================ -->
+     <section class="top-banner-careers">
+    <div>
+        <h1>CAREERS</h1>
+    </div>
+   </section>
+
     <!-- Tabs -->
+
     <div class="tabs">
       <div class="tab active" data-filter="all">All Posts</div>
       <div class="tab" data-filter="upcoming">Upcoming</div>
@@ -105,7 +129,91 @@
 
     <!-- Events -->
     <div class="events-grid" id="eventsGrid"></div>
+    
 
+      
+    <footer class="about-footer">
+      <!-- TOP -->
+      <div class="about-footer-top">
+        <div class="about-footer-title">
+          <p>We are here to support You</p>
+          <h2>Connect with us</h2>
+        </div>
+
+        <div class="about-subscribe-box">
+          <input type="email" placeholder="Enter your mail id" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <hr />
+
+      <!-- BOTTOM -->
+      <div class="footer-content">
+        <!-- QUICK LINKS -->
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <ul>
+            <li>Highlights</li>
+            <li>About us</li>
+            <li>Navident</li>
+            <li>MicronMapper</li>
+            <li>B&B Dental</li>
+            <li>Blog</li>
+            <li>Event</li>
+          </ul>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li>Dental implants</li>
+            <li>Free hand Surgical</li>
+            <li>Computer Guided Surgery</li>
+            <li>Allograft</li>
+            <li>Xenograft</li>
+            <li>Robotic Navigation</li>
+            <li>Photogrammetry</li>
+            <li>Science</li>
+          </ul>
+        </div>
+
+        <!-- ADDRESS -->
+        <div class="footer-col address">
+          <h4>Address</h4>
+
+          <p class="he-red">Operation and Communication Address</p>
+          <p>
+            84, 1st floor, Thirupathy Nagar,<br />
+            Mainroad, 1st Cross street,<br />
+            Valasaravakkam, Chennai-600087.
+          </p>
+
+          <p class="he-red">Registered Office Address</p>
+          <p>
+            104/5, 6th street, s-1, 2nd floor, The Brown CLS Bulding, Ratha
+            Avenue, Valasaravakam, Chennai-600087.
+          </p>
+
+          <p class="contact">📞 +91 44 485 93250</p>
+          <p class="contact">📞+91 98198 93250 ,+91 98403 20250</p>
+          <p class="contact">✉ info@marksbiotech.com</p>
+        </div>
+
+        <!-- LOGO + MAP -->
+        <div class="footer-col logo-map">
+          <img
+            src="assets/imgs/marks-biotech-logo 1.png"
+            alt="Marks Biotech Logo"
+            class="logo"
+          />
+          <div class="map-box">Location</div>
+        </div>
+      </div>
+    </footer>
+
+   
     <script>
       const eventsData = [
         {
@@ -114,7 +222,7 @@
           date: "2021-06-21",
           type: "seminar",
           status: "past",
-          image: "https://via.placeholder.com/300x180",
+          image: "./assets/imgs/Rectangle 19.png",
           organizer: "Set Your Vendor",
         },
         {
@@ -123,7 +231,7 @@
           date: "2021-05-06",
           type: "installation",
           status: "past",
-          image: "https://via.placeholder.com/300x180",
+          image: "./assets/imgs/Rectangle 19 (1).png",
           organizer: "Set Your Vendor",
         },
         {
@@ -132,7 +240,7 @@
           date: "2021-03-28",
           type: "seminar",
           status: "past",
-          image: "https://via.placeholder.com/300x180",
+          image: "./assets/imgs/Rectangle 19 (2).png",
           organizer: "Set Your Vendor",
         },
         {
@@ -141,7 +249,7 @@
           date: "2026-02-15",
           type: "training",
           status: "upcoming",
-          image: "https://via.placeholder.com/300x180",
+          image: "./assets/imgs/Rectangle 19 (3).png",
           organizer: "Set Your Vendor",
         },
         {
@@ -150,7 +258,7 @@
           date: "2026-03-30",
           type: "seminar",
           status: "upcoming",
-          image: "https://via.placeholder.com/300x180",
+          image: "./assets/imgs/Rectangle 19 (4).png",
           organizer: "Set Your Vendor",
         },
         {
@@ -159,7 +267,7 @@
           date: "2026-06-28",
           type: "seminar",
           status: "upcoming",
-          image: "https://via.placeholder.com/300x180",
+          image: "./assets/imgs/Rectangle 19 (5).png",
           organizer: "Set Your Vendor",
         },
       ];
@@ -186,12 +294,17 @@
           <img src="${event.image}" alt="${event.title}">
           <div class="event-content">
             <div class="event-title">${event.title}</div>
-            <div class="event-date">${new Date(event.date).toDateString()}</div>
-            <div class="event-organizer">Organized by ${event.organizer}</div>
+            <div class="event-date">
+  <i class="fa-solid fa-calendar-days"></i>
+  ${new Date(event.date).toDateString()}
+</div>
+            <div class= "div-box">  <div>  
+            <div class="event-organizer">Organized by</div>
+               <div class="event-organizer1">  ${event.organizer}</div> </div>
             <div class="event-footer">
               <span></span>
               <a href="#" class="learn-more">Learn More</a>
-            </div>
+            </div> </div>
           </div>
         </div>
       `;
